@@ -1,6 +1,6 @@
 # Real-Time Sobel Edge Detection Accelerator on Efinix Trion T20 FPGA
 
-**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681) · [Portfolio](https://antonyjose681.github.io))  
+**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681))  
 **Target Platform:** Vicharak Vaaman Board • Efinix Trion T20F324 FPGA (19,728 LEs) + Rockchip ARM CPU  
 **Presentation Theme:** FPGA Circuit Slate & Copper Trace *(12-Slide Technical Architecture & Evaluation Case Study)*
 
